@@ -837,7 +837,6 @@ footer p {
     }
 }
 
-/* Responsive */
 @media (max-width: 900px) {
     .hero {
         flex-direction: column;
@@ -865,14 +864,33 @@ footer p {
         left: 0;
         width: 100%;
         background-color: var(--bg-card);
-        padding: 1.2rem 0;
+        padding: 0;                  
+        gap: 0;                      
         border-bottom: 1px solid var(--border);
     }
     .nav-links.active {
         display: flex;
     }
+    .nav-links li {
+        width: 100%;
+        margin: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08); 
+    }
+    .nav-links li:last-child {
+        border-bottom: none;
+    }
     .nav-links a {
-        margin: 0.7rem 2rem;
+        display: block;
+        width: 100%;
+        margin: 0;                   
+        padding: 0.85rem 2rem;       
+        font-size: 0.95rem;
+        transition: background 0.2s ease, color 0.2s ease;
+    }
+    .nav-links a:hover,
+    .nav-links a:active {
+        background: rgba(56, 189, 248, 0.08);
+        color: var(--primary);
     }
     .hero-content h1 {
         font-size: 2.4rem;
@@ -881,10 +899,6 @@ footer p {
         font-size: 1.3rem;
     }
 }
-
-
-
-
 
 /* Currently Learning / Building Section */
 .focus-grid {
