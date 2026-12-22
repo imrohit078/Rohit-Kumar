@@ -92,7 +92,7 @@ if (contactForm) {
 
             if (response.status === 200) {
                 resultText.style.color = '#4ade80'; 
-                resultText.innerText = 'Message sent successfully! Check your email.';
+                resultText.innerText = "Message sent! Thanks for connecting — I'll reply shortly.";
                 contactForm.reset();
             } else {
                 resultText.style.color = '#f87171';
